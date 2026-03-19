@@ -1,0 +1,9 @@
+Início do projeto
+Autor: $ (cat ../ALUNO.md | grep 'Nome:')
+Matrícula: $ (cat ../ALUNO.md | grep 'Matrícula:')
+Checklist: terminal OK
+linha 1
+linha 2
+linha 3
+linha 4
+linha 5
